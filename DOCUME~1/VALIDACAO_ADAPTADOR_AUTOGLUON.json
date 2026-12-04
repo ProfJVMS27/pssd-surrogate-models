@@ -1,0 +1,11 @@
+{
+  "source": "User-provided Linux output: teste_adaptador_autogluon_CUsd2lxH/resumo.json",
+  "samples": 512,
+  "energy_groups": 30,
+  "maximum_absolute_difference": 2.384185791015625e-7,
+  "mean_absolute_difference": 1.673470391530844e-11,
+  "absolute_tolerance": 2e-5,
+  "relative_tolerance": 1e-5,
+  "passed": true,
+  "scope": "Comparison with previously saved predictions in the original Linux environment; not external validation."
+}
