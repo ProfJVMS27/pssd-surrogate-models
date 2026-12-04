@@ -1,0 +1,9 @@
+{
+  "n_nao_empates": 6477,
+  "estatistica_w": 2.0,
+  "contagem_cauda": "3",
+  "log10_p_exato_condicional_bilateral": -1948.9931306652227,
+  "p_notacao_cientifica": "1.015943e-1949",
+  "metodo": "enumeracao exata da cauda sob sinais equiprovaveis, postos com empates",
+  "ressalva": "pressupoe simetria e independencia de sinais; amostras podem ser dependentes"
+}

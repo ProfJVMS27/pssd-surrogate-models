@@ -1,0 +1,133 @@
+{
+  "amostras_teste": 6477,
+  "resultados": {
+    "autogluon": {
+      "media_rmse_bins_codificado": 0.01457809717188478,
+      "media_mae_bins_codificado": 0.00605370094926286,
+      "r2_medio_bins_finitos_codificado": 0.9998528663158989,
+      "bins_com_r2_indefinido": 0,
+      "rmse_log_positivos": 0.022347286909065008,
+      "mae_log_positivos": 0.00906466413694404,
+      "erro_absoluto_log_mediana": 0.005393623041999529,
+      "erro_absoluto_log_p95": 0.026829640872507887,
+      "erro_absoluto_log_p99": 0.05709881155802398,
+      "erro_relativo_pct_mediana_positivos": 1.2419352668002759,
+      "erro_relativo_pct_media_positivos": 2.213388996393703,
+      "erro_relativo_pct_p95_positivos": 6.19690658799782,
+      "razao_predito_referencia_mediana_positivos": 1.0002526064590493,
+      "n_positivos": 126191,
+      "n_zeros": 68119
+    },
+    "mlp": {
+      "media_rmse_bins_codificado": 0.11252283977871996,
+      "media_mae_bins_codificado": 0.0668361947333251,
+      "r2_medio_bins_finitos_codificado": 0.9941318727954346,
+      "bins_com_r2_indefinido": 0,
+      "rmse_log_positivos": 0.13963827912622004,
+      "mae_log_positivos": 0.07695015465787892,
+      "erro_absoluto_log_mediana": 0.05079240753630199,
+      "erro_absoluto_log_p95": 0.2264910505008968,
+      "erro_absoluto_log_p99": 0.45680045218664994,
+      "erro_relativo_pct_mediana_positivos": 11.694572451176876,
+      "erro_relativo_pct_media_positivos": 128.61937186225455,
+      "erro_relativo_pct_p95_positivos": 50.357906940416626,
+      "razao_predito_referencia_mediana_positivos": 1.0042352470329952,
+      "n_positivos": 126191,
+      "n_zeros": 68119
+    },
+    "gam_ridge": {
+      "media_rmse_bins_codificado": 0.6877893272223503,
+      "media_mae_bins_codificado": 0.4520819961181693,
+      "r2_medio_bins_finitos_codificado": 0.8604050037902748,
+      "bins_com_r2_indefinido": 0,
+      "rmse_log_positivos": 0.7154713737917873,
+      "mae_log_positivos": 0.4727787480251961,
+      "erro_absoluto_log_mediana": 0.3053200116411685,
+      "erro_absoluto_log_p95": 1.545380698562918,
+      "erro_absoluto_log_p99": 2.636236763635776,
+      "erro_relativo_pct_mediana_positivos": 65.03142848214145,
+      "erro_relativo_pct_media_positivos": 187.35147340048925,
+      "erro_relativo_pct_p95_positivos": 623.0759249539524,
+      "razao_predito_referencia_mediana_positivos": 1.0415452253482833,
+      "n_positivos": 126191,
+      "n_zeros": 68119
+    },
+    "ridge": {
+      "media_rmse_bins_codificado": 1.372127701934098,
+      "media_mae_bins_codificado": 1.0537832629747914,
+      "r2_medio_bins_finitos_codificado": 0.4512663865245376,
+      "bins_com_r2_indefinido": 0,
+      "rmse_log_positivos": 1.4166502750421188,
+      "mae_log_positivos": 1.079970926414792,
+      "erro_absoluto_log_mediana": 0.8791487551977148,
+      "erro_absoluto_log_p95": 2.9263236629523472,
+      "erro_absoluto_log_p99": 3.819021459174089,
+      "erro_relativo_pct_mediana_positivos": 97.72493969754254,
+      "erro_relativo_pct_media_positivos": 660.5914515863849,
+      "erro_relativo_pct_p95_positivos": 2365.8843912834964,
+      "razao_predito_referencia_mediana_positivos": 0.5547666688966562,
+      "n_positivos": 126191,
+      "n_zeros": 68119
+    }
+  },
+  "comparacao_pareada": {
+    "metrica": "MAE por amostra, media dos 30 bins na escala codificada",
+    "n_amostras": 6477,
+    "estatistica_wilcoxon": 2.0,
+    "valor_p_bilateral": 0.0,
+    "mediana_diferenca_autogluon_menos_mlp": -0.05518728448735354,
+    "autogluon_mae_menor": 6476,
+    "mlp_mae_menor": 1,
+    "empates": 0,
+    "ressalva": "Amostras e bins podem ser dependentes; o teste nao prova causalidade nem validacao externa."
+  },
+  "inferencia": {
+    "autogluon": {
+      "tempos_lote_segundos": [
+        87.56104425247759,
+        87.77791827823967
+      ],
+      "mediana_lote_segundos": 87.66948126535863,
+      "mediana_ms_por_amostra_em_lote": 13.535507374611491
+    },
+    "mlp": {
+      "tempos_lote_segundos": [
+        0.022410934790968895,
+        0.014918627217411995
+      ],
+      "mediana_lote_segundos": 0.018664781004190445,
+      "mediana_ms_por_amostra_em_lote": 0.002881701560010876
+    }
+  },
+  "hashes_dados": {
+    "Usable_Data.csv": "0a47a0c2dd3adff1f3b0b697fc85905edfc7836bd1716ab658b11f1c60532ef6",
+    "relative_factors_data.csv": "28005c2df2cf12a7b3c6766f8f2a0089b6d2620f14fdaed27c6ea3f8626b9e5a",
+    "splits.csv": "68a2aca5e0f21131baf1242e3812fa6eb1bc25fa55ded6fd2b5115ecfe1e409a"
+  },
+  "hashes_predicoes": {
+    "autogluon": "736df4c985908439cc21d0b1b99144dbd1129c433c92a20345a86cda54f5da3e",
+    "mlp": "f507c0b271888761329ef3d92a605d96031aeac85987bdde904f3e8307278c2c",
+    "gam_ridge": "5830f95d7e63accf290cdd6e4bed3cab67e3776cdc00b41ebbe37b65fe3628ad",
+    "ridge": "213ea49eb4c1f7dbdc1dd87f858dc7384181181da493ff8941da668a368c3823"
+  },
+  "versoes": {
+    "python": "3.11.18",
+    "autogluon_core": "1.5.0",
+    "tensorflow": "2.20.0",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3",
+    "scikit_learn": "1.7.2"
+  },
+  "observacoes": [
+    "Nenhum modelo foi treinado nesta etapa.",
+    "Os zeros foram identificados no arquivo de fatores relativos original.",
+    "O erro relativo foi calculado apenas para referencias positivas.",
+    "Erros relativos podem ser extremos para valores de referencia muito pequenos.",
+    "O tempo por amostra e a divisao do tempo do lote pelo numero de amostras; nao e latencia de uma predicao isolada.",
+    "Tempos dependem da carga compartilhada, do cache e do hardware durante a medicao.",
+    "O teste nao e uma base externa independente e nao deve ser usado para nova selecao.",
+    "Fluencia integral, buildup e SHAP nao foram calculados nesta etapa."
+  ],
+  "tempo_total_segundos": 220.89569695387036
+}

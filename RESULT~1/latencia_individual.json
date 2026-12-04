@@ -1,0 +1,25 @@
+{
+  "row_id": 8,
+  "amostra": "primeira observacao da particao de teste",
+  "tempos_ms": {
+    "autogluon": [
+      18463.59744761139,
+      18676.842756569386,
+      19061.763364821672
+    ],
+    "mlp": [
+      8.402349427342415,
+      7.912317290902138,
+      7.951182313263416
+    ]
+  },
+  "mediana_ms": {
+    "autogluon": 18676.842756569386,
+    "mlp": 7.951182313263416
+  },
+  "observacoes": [
+    "Tres medicoes apos aquecimento de uma amostra; nao caracterizam toda a distribuicao.",
+    "Objetos preditores carregados antes da medida; leituras tardias de modelos e preparacao dos atributos podem estar incluidas.",
+    "Comparacao nesta maquina e carga de trabalho; nao estabelece classificacao geral de tecnologias."
+  ]
+}

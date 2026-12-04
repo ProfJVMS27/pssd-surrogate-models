@@ -1,0 +1,22 @@
+{
+  "mlp/modelo_continuado.keras": {
+    "sha256": "6ef370aa6160463c69d815f841425013a48efa68feefbb3fb2c8d58d6d5fcbb0",
+    "bytes": 566778
+  },
+  "mlp/scaler_x.joblib": {
+    "sha256": "a9fd9b9ed7d42a236382277a43bac5027be49c1c38dc4fb40b38f21aedff3b2d",
+    "bytes": 671
+  },
+  "mlp/scaler_y.joblib": {
+    "sha256": "07fd16ac107d3cbf51ac348500ac742444b03dc316216db72a94aa5f340fb968",
+    "bytes": 1335
+  },
+  "baselines/gam_ridge.joblib": {
+    "sha256": "638f68027c155f1ed48481ae0c19a97734ac28f48d0a7dbe93a674a483b57176",
+    "bytes": 10561
+  },
+  "baselines/ridge.joblib": {
+    "sha256": "956ca0a9215ce5c46b56d31c2cc921cc536cabfec35c95f52a661c9f5e1d79ce",
+    "bytes": 2081
+  }
+}

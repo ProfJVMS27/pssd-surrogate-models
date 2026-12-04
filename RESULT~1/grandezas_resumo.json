@@ -1,0 +1,128 @@
+{
+  "resultados": {
+    "autogluon": {
+      "soma_relativa": {
+        "n": 6477,
+        "n_referencia_positiva": 6477,
+        "mae": 346408446.3685477,
+        "rmse": 20910440665.600075,
+        "r2": 0.29848754903272934,
+        "erro_relativo_mediano_pct": 1.0059494903814101,
+        "erro_relativo_p95_pct": 5.971120557931234
+      },
+      "fluencia_30grupos": {
+        "n": 6477,
+        "n_referencia_positiva": 6477,
+        "mae": 0.1855992881262591,
+        "rmse": 9.100997992379266,
+        "r2": 0.9813296793632951,
+        "erro_relativo_mediano_pct": 1.005949490381408,
+        "erro_relativo_p95_pct": 5.971120557931234
+      },
+      "indice_pssd": {
+        "n": 6477,
+        "n_referencia_positiva": 6477,
+        "mae": 374015851.98180234,
+        "rmse": 20790358366.044106,
+        "r2": 0.4406394699044933,
+        "erro_relativo_mediano_pct": 0.9376201513404734,
+        "erro_relativo_p95_pct": 5.895509559142994
+      }
+    },
+    "mlp": {
+      "soma_relativa": {
+        "n": 6477,
+        "n_referencia_positiva": 6477,
+        "mae": 426529862.92966634,
+        "rmse": 24934174295.480637,
+        "r2": 0.002531946620259351,
+        "erro_relativo_mediano_pct": 9.693060269702876,
+        "erro_relativo_p95_pct": 44.73646316487123
+      },
+      "fluencia_30grupos": {
+        "n": 6477,
+        "n_referencia_positiva": 6477,
+        "mae": 1.7481667519183388,
+        "rmse": 90.75607634023626,
+        "r2": -0.8566291413808063,
+        "erro_relativo_mediano_pct": 9.693060269702878,
+        "erro_relativo_p95_pct": 44.736463164871225
+      },
+      "indice_pssd": {
+        "n": 6477,
+        "n_referencia_positiva": 6477,
+        "mae": 497591454.9426478,
+        "rmse": 25488302571.261063,
+        "r2": 0.15928325920663378,
+        "erro_relativo_mediano_pct": 11.991035699460232,
+        "erro_relativo_p95_pct": 48.86098119884366
+      }
+    },
+    "gam_ridge": {
+      "soma_relativa": {
+        "n": 6477,
+        "n_referencia_positiva": 6477,
+        "mae": 436599989.8795161,
+        "rmse": 24969617660.7326,
+        "r2": -0.0003058254521584036,
+        "erro_relativo_mediano_pct": 52.64629467171753,
+        "erro_relativo_p95_pct": 208.1354848933731
+      },
+      "fluencia_30grupos": {
+        "n": 6477,
+        "n_referencia_positiva": 6477,
+        "mae": 1.426751783568187,
+        "rmse": 50.07289609844543,
+        "r2": 0.43482992213195326,
+        "erro_relativo_mediano_pct": 52.64629467171754,
+        "erro_relativo_p95_pct": 208.1354848933731
+      },
+      "indice_pssd": {
+        "n": 6477,
+        "n_referencia_positiva": 6477,
+        "mae": 589795373.1291885,
+        "rmse": 27804416159.27128,
+        "r2": -0.000450090157417371,
+        "erro_relativo_mediano_pct": 51.807833410369255,
+        "erro_relativo_p95_pct": 153.83925703726868
+      }
+    },
+    "ridge": {
+      "soma_relativa": {
+        "n": 6477,
+        "n_referencia_positiva": 6477,
+        "mae": 436600031.4684337,
+        "rmse": 24969617686.16892,
+        "r2": -0.0003058274901628355,
+        "erro_relativo_mediano_pct": 94.65567522420416,
+        "erro_relativo_p95_pct": 1035.5529466926662
+      },
+      "fluencia_30grupos": {
+        "n": 6477,
+        "n_referencia_positiva": 6477,
+        "mae": 1.8863311700837382,
+        "rmse": 65.21235781961592,
+        "r2": 0.04140856338149268,
+        "erro_relativo_mediano_pct": 94.65567522420416,
+        "erro_relativo_p95_pct": 1035.5529466926662
+      },
+      "indice_pssd": {
+        "n": 6477,
+        "n_referencia_positiva": 6477,
+        "mae": 589795451.3824881,
+        "rmse": 27804417183.69551,
+        "r2": -0.0004501638784646378,
+        "erro_relativo_mediano_pct": 97.46451021191915,
+        "erro_relativo_p95_pct": 898.1431164690906
+      }
+    }
+  },
+  "observacoes": [
+    "Soma dos 30 grupos como representados na base; cobertura energetica limitada.",
+    "A normalizacao relativa e a regra do indice foram reproduzidas a partir dos scripts e dados PSSD recuperados.",
+    "Chamar soma relativa de buildup de fluencia depende de confirmar a inclusao da componente nao colidida.",
+    "Indice ponderado usa os coeficientes do script EBF recuperado; natureza e fonte dos coeficientes devem ser verificadas.",
+    "Predicoes convertidas por 10**y sem mascara baseada em zeros verdadeiros; sentinel pode gerar contribuicao nao nula.",
+    "Fluencia condicionada a geometria e normalizacao da fonte do PSSD; nao implica validacao experimental."
+  ]
+}

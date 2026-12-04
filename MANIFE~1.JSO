@@ -1,0 +1,472 @@
+[
+  {
+    "arquivo": "dados/fluencia_nao_colidida.csv.gz",
+    "bytes": 429998,
+    "sha256": "95528fa57a3fb71f02422eb33b567b29ee8b872d9bdd1f01926212b50d22364d"
+  },
+  {
+    "arquivo": "dados/log_relative_factors.csv",
+    "bytes": 17782644,
+    "sha256": "85ad9616b0b850296032a37014cdfa7bcf829f9d29b6db913a301e49821e47c8"
+  },
+  {
+    "arquivo": "dados/relative_factors_data.csv",
+    "bytes": 17647981,
+    "sha256": "28005c2df2cf12a7b3c6766f8f2a0089b6d2620f14fdaed27c6ea3f8626b9e5a"
+  },
+  {
+    "arquivo": "dados/splits.csv",
+    "bytes": 774481,
+    "sha256": "68a2aca5e0f21131baf1242e3812fa6eb1bc25fa55ded6fd2b5115ecfe1e409a"
+  },
+  {
+    "arquivo": "dados/Usable_Data.csv",
+    "bytes": 14312065,
+    "sha256": "0a47a0c2dd3adff1f3b0b697fc85905edfc7836bd1716ab658b11f1c60532ef6"
+  },
+  {
+    "arquivo": "documentacao/AUDITORIA_FIGURAS_E_TALLY.md",
+    "bytes": 4776,
+    "sha256": "f922ea09f62e66d235edd1a845b4bddd3128828804cfc989868d17400c236de1"
+  },
+  {
+    "arquivo": "documentacao/AUDITORIA_GRUPOS_ENERGIA.md",
+    "bytes": 1960,
+    "sha256": "0ebb8142169d92097800b6bdfc3eae1befa310ea7528dfcb34fb8907bd2e02aa"
+  },
+  {
+    "arquivo": "documentacao/INSTRUCOES_SCRIPTS.md",
+    "bytes": 2794,
+    "sha256": "4b26b934448fc37de27e227b50b438c5cc23aa8c0f3216b45121205f0072b7df"
+  },
+  {
+    "arquivo": "documentacao/LICENCA_SOFTWARE_ORIGINAL_PSSD_MIT.txt",
+    "bytes": 1066,
+    "sha256": "9c08fb64ad770cc7445235a4d352eb8430b15070ca64e8d670c69f08742e04b9"
+  },
+  {
+    "arquivo": "documentacao/RECONCILIACAO_FLUENCIA_BUILDUP.md",
+    "bytes": 7557,
+    "sha256": "c980db609eea76a358f4c67a0b10115b14813bac1935cf74afbee1650c441758"
+  },
+  {
+    "arquivo": "documentacao/VALIDACAO_ADAPTADOR_AUTOGLUON.json",
+    "bytes": 439,
+    "sha256": "c979b20cb7ec9780068188a8041afd625f016ffdc98b32159fea2389947e4104"
+  },
+  {
+    "arquivo": "documentacao/versoes_ambiente.txt",
+    "bytes": 2388,
+    "sha256": "b9c2217bf6599a5b85813f2c66d6df683ee988d08ea91906f00d16add5e2f22c"
+  },
+  {
+    "arquivo": "figuras/buildup_factor_scatter.pdf",
+    "bytes": 22457,
+    "sha256": "d0ba588a624b286f7e5a17f314e1e5d8028504895b5c6864fdc523c3c5be61c0"
+  },
+  {
+    "arquivo": "figuras/errors_by_condition_medium.pdf",
+    "bytes": 23647,
+    "sha256": "036ec7b65baf3bb8e64ec371e02419e8a986dff0e89fe4808059d16f0b1ccd0e"
+  },
+  {
+    "arquivo": "figuras/errors_by_energy_medium.pdf",
+    "bytes": 17512,
+    "sha256": "419a6219169ecad2b578ce85862e77e4148ad97967d3f63e12870066b681388b"
+  },
+  {
+    "arquivo": "figuras/fluence_relative_errors.pdf",
+    "bytes": 12609,
+    "sha256": "c11ec687e4e437b01e7f861654460334f93c2cc162dbd3d42eb6ac7eec31c9d4"
+  },
+  {
+    "arquivo": "figuras/fluence_scatter.pdf",
+    "bytes": 16645,
+    "sha256": "016df7b35d3b787494aa6e8dd5a2b450b5fc8a67430bd3718ed521cadb37cfaf"
+  },
+  {
+    "arquivo": "figuras/partial_dependence.pdf",
+    "bytes": 24667,
+    "sha256": "f9e63c14a90cd26f50f40483e8615354c49b0e54d791cbd72891f265620d6bb8"
+  },
+  {
+    "arquivo": "figuras/permutation_importance.pdf",
+    "bytes": 12528,
+    "sha256": "34c0802d52040f2fdbb7d64daad335d26ec3542a896597a44e2f5c3f2d01d8bb"
+  },
+  {
+    "arquivo": "figuras/shap_fluencia_provisorio.pdf",
+    "bytes": 13206,
+    "sha256": "5cd98b4b81dbbbbded1a4003baddae863e152d399234748dcdcbaecc9e6891da"
+  },
+  {
+    "arquivo": "LICENSE",
+    "bytes": 1101,
+    "sha256": "56009039ca4d502937e21d0b0b4f2377cabb32e92ae255f05a0293adf2718876"
+  },
+  {
+    "arquivo": "modelos/baselines/gam_ridge.joblib",
+    "bytes": 10561,
+    "sha256": "638f68027c155f1ed48481ae0c19a97734ac28f48d0a7dbe93a674a483b57176"
+  },
+  {
+    "arquivo": "modelos/baselines/ridge.joblib",
+    "bytes": 2081,
+    "sha256": "956ca0a9215ce5c46b56d31c2cc921cc536cabfec35c95f52a661c9f5e1d79ce"
+  },
+  {
+    "arquivo": "modelos/manifesto.json",
+    "bytes": 703,
+    "sha256": "b9829b813a0d93d5564f22dbce6bfd4335d6cdf1faead4ccc1a730b194d6941e"
+  },
+  {
+    "arquivo": "modelos/mlp/modelo_continuado.keras",
+    "bytes": 566778,
+    "sha256": "6ef370aa6160463c69d815f841425013a48efa68feefbb3fb2c8d58d6d5fcbb0"
+  },
+  {
+    "arquivo": "modelos/mlp/scaler_x.joblib",
+    "bytes": 671,
+    "sha256": "a9fd9b9ed7d42a236382277a43bac5027be49c1c38dc4fb40b38f21aedff3b2d"
+  },
+  {
+    "arquivo": "modelos/mlp/scaler_y.joblib",
+    "bytes": 1335,
+    "sha256": "07fd16ac107d3cbf51ac348500ac742444b03dc316216db72a94aa5f340fb968"
+  },
+  {
+    "arquivo": "README.md",
+    "bytes": 5538,
+    "sha256": "5a7405a4548f4e28c9f3363a2a26aa4aa0c42b1f67af7a63dbe0398cff288e22"
+  },
+  {
+    "arquivo": "resultados/execucao.json",
+    "bytes": 1055,
+    "sha256": "79795fe4a4ac274580e6d5adb4e0fa5330609fa7d0f0857ea49eb11d46967f7b"
+  },
+  {
+    "arquivo": "resultados/grandezas_por_amostra.csv",
+    "bytes": 2156223,
+    "sha256": "ff3ebb8fa55677c430fb62452652596f95c3f75913dd04faf6a0632f39b6b563"
+  },
+  {
+    "arquivo": "resultados/grandezas_resumo.json",
+    "bytes": 4482,
+    "sha256": "0c103edac5aacd282265f23f683e6f652577e1560d8fff34792ba3b2a2907871"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/historico_continuacao.csv",
+    "bytes": 4581,
+    "sha256": "e6629edbfd0ed11dd9300ad7d7f030ea3594348d4df3d465d43290bcdd6a3c6f"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/optuna_tentativas.csv",
+    "bytes": 6300,
+    "sha256": "773cc85e8afbe68c0992ed42a36e4775c826353b4106194598cbed5a342f14ad"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0000_historico.csv",
+    "bytes": 7729,
+    "sha256": "bf3ca76967105587fb6f5b8a8eb10e248476c793fec96403d67372867914cefc"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0001_historico.csv",
+    "bytes": 7770,
+    "sha256": "5299770f015c51ef545d2ffa4cdb3d669752ab8b9318501d02780fb45e1ae318"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0002_historico.csv",
+    "bytes": 7778,
+    "sha256": "509101610a7f5723f3ae15a1be7d758b6eeefe0df823a421dc38d4d7c57a2376"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0003_historico.csv",
+    "bytes": 7723,
+    "sha256": "ae171af97a78d6d03423e342ae3f090818ba30d870204e6cce3ccfa88b585b93"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0004_historico.csv",
+    "bytes": 7835,
+    "sha256": "5b1492d8ceb90300b2ae4b7a162ad74032672e0631046150bb5a113dfbe557d5"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0005_historico.csv",
+    "bytes": 7674,
+    "sha256": "813552c5441d13c01d7f6487f4e3faed84161e49e4c5121ac4ab6433049a6274"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0006_historico.csv",
+    "bytes": 7719,
+    "sha256": "c9a5db388ab723d97e52d0a1aeaad394575f1b0a709a08430c92ab0346a220bd"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0007_historico.csv",
+    "bytes": 7081,
+    "sha256": "878232ae715161d6ae8e74659c0c14e37748e2b681b657245f6ffa0abc22328d"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0008_historico.csv",
+    "bytes": 7734,
+    "sha256": "aa44fd6f99adc3cc69260a42636f2c93c343e9cfe7298cd4e8fa2dc3f81b4666"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0009_historico.csv",
+    "bytes": 7829,
+    "sha256": "6fb1fd3e866844d5ab4362937c286f49d5df39817b3fc9b525ed51db3bf3ac5d"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0010_historico.csv",
+    "bytes": 7917,
+    "sha256": "31a0d97a352c2c49a59fc18ac70de755133aadbb3770d55a13eb5717d9c1c8d8"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0011_historico.csv",
+    "bytes": 7915,
+    "sha256": "059ce4bcf8a496966b1c5a68a4aec5d6ea9b4c59506bb5f599cbba8fb279b3a5"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0012_historico.csv",
+    "bytes": 7951,
+    "sha256": "f4d62daefa40faacae35d99451a367354cf8c562018792430b58a864b10333aa"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0013_historico.csv",
+    "bytes": 8051,
+    "sha256": "ebe0d157f2d8eb97c9d28686885e9597db1ff25a037a43b3a26a889a22dab229"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0014_historico.csv",
+    "bytes": 3502,
+    "sha256": "ded88e9c25d77fc14888248f741ee0e81382232a60a7d90bf0fe782ffcb4f70f"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0015_historico.csv",
+    "bytes": 6176,
+    "sha256": "33cab809ce430dc91a009ac54d71918b6e2d41200d7f7842284cf2ed4d5d4577"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0016_historico.csv",
+    "bytes": 7124,
+    "sha256": "0d5246511e5f0f5d239a37414ca1fb4616f177fb625aeb8aa1d2167848424fe3"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0017_historico.csv",
+    "bytes": 7653,
+    "sha256": "9cce650b29819e9de5455e8a2f787a8f693752ba26198677d4c6359c4056f129"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0018_historico.csv",
+    "bytes": 7843,
+    "sha256": "5245f6d3726bc9f60e229e20d4971bcfad6e5030c0ed56d85dc4e5f62cfdf12a"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0019_historico.csv",
+    "bytes": 7738,
+    "sha256": "8aaa5cfddf689890a2c25dff875776a8af364cfd04c8703a0417acc2da7b3e62"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0020_historico.csv",
+    "bytes": 6294,
+    "sha256": "af8dec3d6bb1aec5216baa64e91e3aa3db2be4ddfbf15bef0d6b551cc2eaa07d"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0021_historico.csv",
+    "bytes": 6767,
+    "sha256": "aec95fc192c1db30b1f2f4832de7b5c1ea6dfb0b1ee49b6aff5558b10f61b163"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0022_historico.csv",
+    "bytes": 7919,
+    "sha256": "80bad0398cfde5c5528fd5a58f387259d4debdd468a1a32bc4e29224fb5a8eca"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0023_historico.csv",
+    "bytes": 6204,
+    "sha256": "1447658ba36034e18aa1c3284d68b1416c94a0aa3f4ac7e377007b3c77f05045"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0024_historico.csv",
+    "bytes": 7937,
+    "sha256": "5b6c3dbcedc92f2582b753f0d2e6cce1d6c35db521a25b1ea4f08de5fb0cf15e"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0025_historico.csv",
+    "bytes": 7995,
+    "sha256": "4e29b4c34add17b904bdf92f6c8a2200c8f89e0ca77bc0c1768e8e7a81554caa"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0026_historico.csv",
+    "bytes": 7972,
+    "sha256": "0ff8b6b2826a4694ff3ac991c3ead06860b29f2ea062257265a6dfebdc78850a"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0027_historico.csv",
+    "bytes": 7932,
+    "sha256": "d28f2c1034c2fa7319a4ae000d49ef425c2025a3778502e8c602fd53c04bab62"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0028_historico.csv",
+    "bytes": 6517,
+    "sha256": "0c5737d7f91ba25f6938f67ef2476488efde2e0ba5fce0c2acdb047367237c44"
+  },
+  {
+    "arquivo": "resultados/historico_treinamento_mlp/trial_0029_historico.csv",
+    "bytes": 7745,
+    "sha256": "f0cc0293bfbed9487eaa9320aae76deff12bacf19a884700c3758008efa4621c"
+  },
+  {
+    "arquivo": "resultados/latencia_individual.json",
+    "bytes": 732,
+    "sha256": "feabf29a9e42d1053a7a8b46842fa812a555975f7954891df7e9255a23bd33b7"
+  },
+  {
+    "arquivo": "resultados/maiores_erros_positivos.csv",
+    "bytes": 9600,
+    "sha256": "87d0f29411f94a5f87bdb40a78e2b9638dba18e2fe4804f1b17711decdae45e1"
+  },
+  {
+    "arquivo": "resultados/manifesto.json",
+    "bytes": 9449,
+    "sha256": "e312983d3c9aca779d5a65db8a91d42ed79d64a67bbfd58e161e6a82c379c6f5"
+  },
+  {
+    "arquivo": "resultados/metricas_por_bin.csv",
+    "bytes": 16728,
+    "sha256": "d97867c761f5428dc6931ba24e1b573624a6feeddd41dd8780e25a8a043172a0"
+  },
+  {
+    "arquivo": "resultados/pdp.csv",
+    "bytes": 7280,
+    "sha256": "a124849a4cd4bddb4cc207a9f4ec672ab9b3b36159dc464022f0e87851b9e098"
+  },
+  {
+    "arquivo": "resultados/permutation.csv",
+    "bytes": 2507,
+    "sha256": "fd86dd414b408839f0db7ade39c3789e34cd3a67aa84af2453e7bf9a05444f99"
+  },
+  {
+    "arquivo": "resultados/predicoes_autogluon.csv",
+    "bytes": 3801262,
+    "sha256": "736df4c985908439cc21d0b1b99144dbd1129c433c92a20345a86cda54f5da3e"
+  },
+  {
+    "arquivo": "resultados/predicoes_gam_ridge.csv",
+    "bytes": 3817765,
+    "sha256": "5830f95d7e63accf290cdd6e4bed3cab67e3776cdc00b41ebbe37b65fe3628ad"
+  },
+  {
+    "arquivo": "resultados/predicoes_mlp.csv",
+    "bytes": 2125286,
+    "sha256": "f507c0b271888761329ef3d92a605d96031aeac85987bdde904f3e8307278c2c"
+  },
+  {
+    "arquivo": "resultados/predicoes_ridge.csv",
+    "bytes": 3824191,
+    "sha256": "213ea49eb4c1f7dbdc1dd87f858dc7384181181da493ff8941da668a368c3823"
+  },
+  {
+    "arquivo": "resultados/resumo.json",
+    "bytes": 5756,
+    "sha256": "f46a8bfe4219e92d8364d6c5d986fcf738310d407e36137109e89e7878bedb53"
+  },
+  {
+    "arquivo": "resultados/shap_media_absoluta_por_bin.csv",
+    "bytes": 6820,
+    "sha256": "eddff84e31f2c78a4a615a9ecbbb9359b52678dd1911bb69d2aebc9681a23f48"
+  },
+  {
+    "arquivo": "resultados/shap_protocolo.json",
+    "bytes": 6212,
+    "sha256": "c32a2c352aa3ae0b58de62627fd038c15526d4d2b357958f6cf5a2b9a23b03a4"
+  },
+  {
+    "arquivo": "resultados/shap_valores.npz",
+    "bytes": 634147,
+    "sha256": "57e30965b81a99e0a3b18136d8c6ee77f6a97c8423f9047337df97018dd51f18"
+  },
+  {
+    "arquivo": "resultados/wilcoxon_exato.json",
+    "bytes": 363,
+    "sha256": "ef38c6859b3f442f5ac85ba07b0f7d437816ce981d1738a0c550a20782294403"
+  },
+  {
+    "arquivo": "scripts/analises_complementares_pssd.py",
+    "bytes": 15309,
+    "sha256": "4c4c9338aa6babd90cd06be0ff27bbd84ff5791112fc8a5bd212490206ad80f5"
+  },
+  {
+    "arquivo": "scripts/analises_permutacao_pdp.py",
+    "bytes": 7446,
+    "sha256": "3f44e4887d8083854c35bce6f9704a32d79ff279be630cc41fefdcf559945ad7"
+  },
+  {
+    "arquivo": "scripts/analises_unificadas.py",
+    "bytes": 15366,
+    "sha256": "b25bef2c8bfc3c048a5054eefdb3ce9967c8ad3c63d3d2878318a5491ea90e8d"
+  },
+  {
+    "arquivo": "scripts/auditar_dados.py",
+    "bytes": 3142,
+    "sha256": "a3cf2283a058fc5d5d8439b6bdf8004dcd1f0fe37ff5d7d1fd75b2adf138c80d"
+  },
+  {
+    "arquivo": "scripts/auditar_normalizacao_pssd.py",
+    "bytes": 3737,
+    "sha256": "a29a004f78112e75da3abbe3afc214552b54c0079e572921b35a8ff9c404e761"
+  },
+  {
+    "arquivo": "scripts/campanha_mlp_v1.py",
+    "bytes": 7753,
+    "sha256": "cf4eb24d04dce92569d6efde8826382e4abd0ee35f9ea01d6d65acde196d3515"
+  },
+  {
+    "arquivo": "scripts/campanhas/campanha_autogluon_v2.py",
+    "bytes": 17456,
+    "sha256": "2c4123253cdbaf32f05599437d18ab80cbe6ac8ba6c2f7eb4c0828a2b9fa65ca"
+  },
+  {
+    "arquivo": "scripts/campanhas/continuar_mlp.py",
+    "bytes": 8029,
+    "sha256": "282b1e1a8e52ac5cbd27e498d080c9f307d778a3f62661272cd85989f85b9d71"
+  },
+  {
+    "arquivo": "scripts/figuras_buildup.py",
+    "bytes": 1717,
+    "sha256": "1ebac4fbd42054eedee2209b05264ec880984b5fe4bd97f1d20f1cfad0dad349"
+  },
+  {
+    "arquivo": "scripts/figuras_fluencia.py",
+    "bytes": 2312,
+    "sha256": "4fc7c71cd45e92ab2a0fea0b6f01cdd04493998b70b415f1061b414fcdca2628"
+  },
+  {
+    "arquivo": "scripts/gerar_particoes.py",
+    "bytes": 2556,
+    "sha256": "f4b044d5945ba224c84683e396d4fbb344599087c42f68430e9ff482dc7b776f"
+  },
+  {
+    "arquivo": "scripts/piloto_compatibilidade.py",
+    "bytes": 6671,
+    "sha256": "056c15c0e5447d825e71ef14d65ba7acc1881013aaa988646c9a850fcb2b756e"
+  },
+  {
+    "arquivo": "scripts/prever_autogluon.py",
+    "bytes": 3025,
+    "sha256": "0e1799d49e434029835c9f2e789960543d7cf9755205dccc2f0730cc91c9a3dd"
+  },
+  {
+    "arquivo": "scripts/progresso_pssd.py",
+    "bytes": 4269,
+    "sha256": "f23b05d563e7ecd5ea62a2638a2d74960e8c1674ca9343385446fdf8d0d93753"
+  },
+  {
+    "arquivo": "scripts/reconciliar_formulas_pssd.py",
+    "bytes": 4018,
+    "sha256": "be298e4e17bef483c4d06e525f6f25779945cbb8a46744e3abbae183f97ce6f6"
+  },
+  {
+    "arquivo": "scripts/verificar_pacote.py",
+    "bytes": 2158,
+    "sha256": "f075dd35664f165231f28fcaad21d4082befe79939069565ffb2492d3ef12e80"
+  }
+]

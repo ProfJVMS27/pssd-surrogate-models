@@ -1,0 +1,25 @@
+{
+  "tempo_segundos": 1009.9966680360958,
+  "versoes": {
+    "python": "3.11.18",
+    "autogluon": "1.5.0",
+    "tensorflow": "2.20.0",
+    "numpy": "2.3.5",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3"
+  },
+  "hashes_entrada": {
+    "Usable_Data.csv": "0a47a0c2dd3adff1f3b0b697fc85905edfc7836bd1716ab658b11f1c60532ef6",
+    "relative_factors_data.csv": "28005c2df2cf12a7b3c6766f8f2a0089b6d2620f14fdaed27c6ea3f8626b9e5a",
+    "splits.csv": "68a2aca5e0f21131baf1242e3812fa6eb1bc25fa55ded6fd2b5115ecfe1e409a",
+    "fluencia_nao_colidida.csv.gz": "95528fa57a3fb71f02422eb33b567b29ee8b872d9bdd1f01926212b50d22364d"
+  },
+  "hashes_predicoes": {
+    "autogluon": "736df4c985908439cc21d0b1b99144dbd1129c433c92a20345a86cda54f5da3e",
+    "mlp": "f507c0b271888761329ef3d92a605d96031aeac85987bdde904f3e8307278c2c",
+    "gam_ridge": "5830f95d7e63accf290cdd6e4bed3cab67e3776cdc00b41ebbe37b65fe3628ad",
+    "ridge": "213ea49eb4c1f7dbdc1dd87f858dc7384181181da493ff8941da668a368c3823"
+  },
+  "teste_previamente_avaliado": true,
+  "modelos_treinados_nesta_etapa": false
+}
